@@ -1,0 +1,269 @@
+/*STYLES GENERAUX*/
+*{	
+	font-family: Avenir, sans-serif;
+    padding: 0px;
+    margin: 0px;	
+    text-align: justify;
+    box-sizing: border-box;
+}
+body{
+    background: #308E8E;
+}
+p{
+    font-size: 1em;
+    line-height: 1.5em;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}
+
+.gras{
+	font-weight : bold;
+			}
+			
+.italic{
+	font-style : italic;
+}
+
+/*HEADER & FOOTER*/
+header, footer{
+    width: 100%;
+    padding: 20px 0px;
+    background-color :#273A3A;
+}
+header{
+    border-bottom: 2px solid #273A3A;
+    height: 80px;
+}
+
+footer{
+    border-top: 2px solid #133417;
+}
+footer p{
+    width: 90%;
+    margin: 0 auto;
+    color: white;
+    text-align: center;
+}
+
+/*SECTIONS*/
+section{
+    display: flex; 
+    flex-flow: row wrap;
+    justify-content: center;
+    width: 100%;
+    padding-bottom: 20px;
+    margin: 70px auto;
+    background-color: #fff;
+	border-radius : 50px;
+	border-bottom: 22px solid #273A3A;
+	border-right : 12px solid #273A3A;
+	border-top: 3px solid #273A3A;
+	border-left : 3px solid #273A3A;
+}
+
+section h2{
+    margin: 20px 0;
+    width: 90%;
+}
+section > div{
+    width: 90%;
+}
+
+/*SECTION INFOS*/
+.QSJ{
+    border-bottom: 2px dashed #ccc;
+}
+.QSJ a{
+    display: block;
+    text-align: center;
+    padding: 10px;
+    margin: 10px auto 30px auto;
+    color: #fff;
+    background-color: #EA0;
+    border-radius: 5px;
+}
+.QSJ h3{
+	margin-bottom : 10px;
+}
+.contact h3{
+	margin-bottom : 5px;
+}
+
+.contact{
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+	line-height : 35px;
+	margin-top : 15px;
+	margin-left : 15px;
+}
+.contact p:first-child{
+    flex: 0 0 40%;
+}
+.contact p:last-child{
+    flex: 0 0 60%;
+}
+.contact li{
+	line-height : 25px;
+}
+.social{
+    display: flex;
+    justify-content: space-around;
+    margin: 10px auto 0px auto;
+}
+.social img{
+    width: 40px;
+    height: 40px;
+	margin: 20px;	
+}
+
+/*SECTION EXP ET FORMATION*/
+.exp{
+    display: flex;
+    flex-flow: row wrap;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+.exp-info{
+    display: flex;
+    flex-flow: column wrap;
+}
+.exp-logo{
+    flex: 0 0 25%;
+    max-width: 100px;
+}
+.exp-info{
+    flex: 0 0 70%;
+    margin-left: auto;
+}
+.exp img{
+    width: 100%;
+}
+.exp h3{
+    font-size:  1.2em;
+}
+.exp h4{
+    font-size:  1em;
+    font-weight: normal;
+}
+
+/*SECTION COMPETENCES*/
+.h3gauche{
+    width: 90%;
+	margin-bottom: 10px;
+}
+.comp{
+    display:flex;
+    flex-flow: row wrap;
+    margin-bottom: 6px;
+}
+.comp p{
+    flex: 0 0 40%;
+}
+.conteneur-barre{
+    flex: 0 0 60%;
+    border-radius: 5px;
+    background-color: grey;
+    border-bottom: 1px ridge grey;
+}
+.barre{
+    display: block;
+    height: 100%;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.c50{
+    width: 50%;
+    background-color: #8B8;
+}
+.c10{
+    width: 10%;
+    background-color: #E0C13A;
+}
+.c80{
+    width: 80%;
+    background-color: #4B8;
+}
+.c85{
+    width: 80%;
+    background-color: #218A5F;
+}
+.c95{
+    width: 95%;
+    background-color: #075C38;
+}
+
+.comp2{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+.conteneur-barre2{
+    flex: 0 0 100%;
+    height: 0.5em;
+    margin-bottom: 0.25em;
+    border-radius: 5px;
+    background-color: grey;
+}
+
+/*SECTION INTERETS*/
+.interet{
+    flex: 0 1 50%;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.interet img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 15px #555;
+	margin-bottom : 15px;
+}
+
+/*VERSION BUREAU DU CV*/
+@media screen and (min-width: 980px){
+    section{
+        width: 80%;
+    }
+    a:hover{
+        color: #EA0;
+    }
+    header h1{
+        width: 80%;
+    }
+    .QSJ, .contact{
+        flex: 0 0 45%;
+    }
+    .QSJ{
+        border-bottom: none;
+        padding-right: 20px;
+        margin-left: auto;
+    }
+    .contact{
+        padding-left: 20px;
+        margin-right: auto;
+    }
+    .QSJ a{
+        border: 2px solid transparent;
+    }
+    .QSJ a:hover{
+        color: #f28835;
+        background-color: #fff;
+        border: 2px solid #f28835;
+        box-shadow: 0px 0px 20px #666;
+    }
+    .exp-logo{
+        flex: 0 0 10%;
+    }
+    .exp-info, .exp-desc{
+        flex: 0 0 85%;
+        margin-left: auto;
+    }
+    .interet{
+        flex: 0 1 25%;
+    }
+}
